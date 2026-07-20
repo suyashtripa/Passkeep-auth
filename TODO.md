@@ -13,6 +13,6 @@
 - [x] 5. Clean up `src/App.css` - Remove unused styles
 - [x] 6. Verify build works
 - [x] 7. Create `vercel.json` to fix Vercel deployment (framework detection, rootDirectory)
-- [ ] 8. Set up GitHub Actions CI/CD workflow
-  - [ ] Create `.github/workflows/ci.yml` with lint + build checks
+- [x] 8. Set up GitHub Actions CI/CD workflow
+  - [x] Create `.github/workflows/ci.yml` with lint + build checks
 
